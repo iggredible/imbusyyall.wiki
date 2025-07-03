@@ -2,4 +2,5 @@ Welcome to the imbusyyall wiki!
 
 
 Demo:
-![imbusyyall](https://github.com/user-attachments/assets/96d1a880-18a6-4288-afbe-0d9e48f40134)
+
+![imbusyyall](https://github.com/user-attachments/assets/b3c05462-e127-4d49-819e-135372cd000d)
